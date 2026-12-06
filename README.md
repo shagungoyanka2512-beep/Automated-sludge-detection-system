@@ -41,3 +41,9 @@ See `Automatedsludgedetection.pdf` for detailed documentation.
 
 ## Developed By
 Shagun goyanka (ECE 2nd year student)
+
+## Live Simulation
+
+Try the project on Wokwi:
+
+[Click here to run the Automated Sludge Detection System](https://wokwi.com/projects/480636331826866177)
